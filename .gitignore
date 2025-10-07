@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.log
+npm-debug.log*
+
+*.tmp
+*.temp
+
+.vscode/
+.idea/
+*.swp
+*.swo
