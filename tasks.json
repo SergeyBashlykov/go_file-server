@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Generate Protobuf",
+            "type": "shell",
+            "command": "protoc",
+            "args": [
+                "--go_out=.",
+                "--go-grpc_out=.",
+                "proto/file_service.proto"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            }
+        }
+    ]
+}
